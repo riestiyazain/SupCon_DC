@@ -1,0 +1,36 @@
+# config.yaml
+device: cuda  # or 'cpu'
+
+# Dataset
+dataset: kadid10k  # Options: "kadid10k", "vsquad"
+train_data: /media/user1/Data 1/Riestiya/dataset/kadid10k/images/
+val_data: /media/user1/Data 1/Riestiya/dataset/kadid10k/images/
+train_csv: /media/user1/Data 1/Riestiya/dataset/kadid10k/csv_kfold_1shot/train_fold_1.csv
+val_csv: /media/user1/Data 1/Riestiya/dataset/kadid10k/csv_kfold_1shot/val_fold_1.csv
+n_shots: 1
+img_size: 224
+batch_size: 48
+
+# Training
+epochs: 40
+lr: 0.0001
+temperature: 0.5
+test_mode: False
+subset_size: 1000 
+
+# Logging and saving
+run_name: benchmark_224_1shot_test
+log_dir: logs/baseline/kadid10k/benchmark_224_1shot_test/
+# Scheduler
+scheduler:
+  type: StepLR
+  params:
+    step_size: 2
+    gamma: 0.9
+
+# Model
+model:
+  type: "ResNetWithoutFFT" 
+  params:
+    img_size: 224
+    num_classes: None  # Example parameter for ResNet
