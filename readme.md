@@ -4,7 +4,7 @@ Image and video processing pipelines often encounter distortions due to varying 
 
 ![Contrastive views](assets/views.jpg)
 
-![Contrastive views](assets/two_stage.jpg) 
+![Two-phase framework](assets/two_stage.jpg) 
 
 ## Dataset 
 Please download the dataset before training. We provide pre-generated stratified k-fold splits for both SupCon and classifier training in the `dataset/csv_kfold_splits_*/` directories. Please adjust the path if you wish to use the provided folds. Otherwise, you can create your own using `create_stratified_csv.py`
@@ -52,7 +52,8 @@ python3 train_classifier_head_stratified.py \
 ```
 
 ## Plotting SupCon Embeddings
-To visualize the embeddings of SupCon, as in the paper for cross dataset evaluation KADID10k - TID2013:
+![UMAP example on paper appendix](assets/embeddings.jpg) 
+To visualize the embeddings of SupCon, as in the appendix for cross dataset evaluation KADID10k - TID2013:
 ```bash
 python3 eval.py \
     --model_name ResNet \
@@ -64,3 +65,4 @@ python3 eval.py \
 
 ## 1 JoD evaluation
 Please download HDRVDP v3 https://hdrvdp.sourceforge.net/wiki/#What_is_new_in_HDR-VDP-3 and KADID10k MATLAB code for distorted image generation https://database.mmsp-kn.de/kadid-10k-database.html . The grid search to (in MATLAB .m) to find distortion parameters to obtain 1 JoD is available in `dataset/KADID10k_1JoD/`
+
