@@ -1,7 +1,7 @@
 import torch
 import torch.nn.functional as F
 
-def NTXent4pLoss(z_anchor, z_easy_positive, z_positive, z_negatives, z_hard_negatives, temperature=0.5):
+def NTXent_4p_loss(z_anchor, z_easy_positive, z_positive, z_negatives, z_hard_negatives, temperature=0.5):
     """
     NT-Xent loss with hard negatives.
 

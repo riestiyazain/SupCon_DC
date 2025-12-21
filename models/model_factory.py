@@ -1,4 +1,4 @@
-from models.sotas import ViT, VGG16DualEncoder, InceptionResNetV2
+from models.sotas import ViT, InceptionResNetV2
 from models.ResNet import ResNet
 
 def get_model(config):
@@ -9,8 +9,6 @@ def get_model(config):
         return ResNet(**model_params)
     elif model_type == "ViT":
         return ViT(**model_params)
-    elif model_type == "VGGdualEncoder":
-        return VGG16DualEncoder(**model_params)
     elif model_type == "InceptionResNetV2":
         return InceptionResNetV2(**model_params)
     else:

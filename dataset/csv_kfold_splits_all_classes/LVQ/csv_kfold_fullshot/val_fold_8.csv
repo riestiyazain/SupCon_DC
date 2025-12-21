@@ -1,0 +1,561 @@
+path,scene,label,frame,level
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_1_frame_0270.jpg,video7,Defocus blur,0270,1
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_2_frame_0000.jpg,video7,Defocus blur,0000,2
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_3_frame_0270.jpg,video7,Defocus blur,0270,3
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_4_frame_0000.jpg,video7,Defocus blur,0000,4
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_2_frame_0010.jpg,video7,Defocus blur,0010,2
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_4_frame_0260.jpg,video7,Defocus blur,0260,4
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_4_frame_0270.jpg,video7,Defocus blur,0270,4
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_1_frame_0000.jpg,video7,Defocus blur,0000,1
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_2_frame_0260.jpg,video7,Defocus blur,0260,2
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_2_frame_0270.jpg,video7,Defocus blur,0270,2
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_3_frame_0000.jpg,video7,Defocus blur,0000,3
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_4_frame_0010.jpg,video7,Defocus blur,0010,4
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_1_frame_0010.jpg,video7,Defocus blur,0010,1
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_1_frame_0020.jpg,video7,Defocus blur,0020,1
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_3_frame_0010.jpg,video7,Defocus blur,0010,3
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_3_frame_0020.jpg,video7,Defocus blur,0020,3
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_2_frame_0020.jpg,video7,Defocus blur,0020,2
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_2_frame_0030.jpg,video7,Defocus blur,0030,2
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_4_frame_0020.jpg,video7,Defocus blur,0020,4
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_4_frame_0030.jpg,video7,Defocus blur,0030,4
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_1_frame_0030.jpg,video7,Defocus blur,0030,1
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_3_frame_0030.jpg,video7,Defocus blur,0030,3
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_2_frame_0040.jpg,video7,Defocus blur,0040,2
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_2_frame_0050.jpg,video7,Defocus blur,0050,2
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_4_frame_0040.jpg,video7,Defocus blur,0040,4
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_4_frame_0050.jpg,video7,Defocus blur,0050,4
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_1_frame_0040.jpg,video7,Defocus blur,0040,1
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_1_frame_0050.jpg,video7,Defocus blur,0050,1
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_2_frame_0060.jpg,video7,Defocus blur,0060,2
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_3_frame_0040.jpg,video7,Defocus blur,0040,3
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_3_frame_0050.jpg,video7,Defocus blur,0050,3
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_4_frame_0060.jpg,video7,Defocus blur,0060,4
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_2_frame_0070.jpg,video7,Defocus blur,0070,2
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_2_frame_0080.jpg,video7,Defocus blur,0080,2
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_1_frame_0060.jpg,video7,Defocus blur,0060,1
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_3_frame_0060.jpg,video7,Defocus blur,0060,3
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_4_frame_0070.jpg,video7,Defocus blur,0070,4
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_4_frame_0080.jpg,video7,Defocus blur,0080,4
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_2_frame_0090.jpg,video7,Defocus blur,0090,2
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_1_frame_0070.jpg,video7,Defocus blur,0070,1
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_1_frame_0080.jpg,video7,Defocus blur,0080,1
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_3_frame_0070.jpg,video7,Defocus blur,0070,3
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_3_frame_0080.jpg,video7,Defocus blur,0080,3
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_4_frame_0090.jpg,video7,Defocus blur,0090,4
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_2_frame_0100.jpg,video7,Defocus blur,0100,2
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_2_frame_0110.jpg,video7,Defocus blur,0110,2
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_1_frame_0090.jpg,video7,Defocus blur,0090,1
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_1_frame_0100.jpg,video7,Defocus blur,0100,1
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_3_frame_0090.jpg,video7,Defocus blur,0090,3
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_3_frame_0100.jpg,video7,Defocus blur,0100,3
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_4_frame_0100.jpg,video7,Defocus blur,0100,4
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_4_frame_0110.jpg,video7,Defocus blur,0110,4
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_2_frame_0120.jpg,video7,Defocus blur,0120,2
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_2_frame_0130.jpg,video7,Defocus blur,0130,2
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_1_frame_0110.jpg,video7,Defocus blur,0110,1
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_3_frame_0110.jpg,video7,Defocus blur,0110,3
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_4_frame_0120.jpg,video7,Defocus blur,0120,4
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_4_frame_0130.jpg,video7,Defocus blur,0130,4
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_2_frame_0140.jpg,video7,Defocus blur,0140,2
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_1_frame_0120.jpg,video7,Defocus blur,0120,1
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_1_frame_0130.jpg,video7,Defocus blur,0130,1
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_3_frame_0120.jpg,video7,Defocus blur,0120,3
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_3_frame_0130.jpg,video7,Defocus blur,0130,3
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_4_frame_0140.jpg,video7,Defocus blur,0140,4
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_2_frame_0150.jpg,video7,Defocus blur,0150,2
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_2_frame_0160.jpg,video7,Defocus blur,0160,2
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_1_frame_0140.jpg,video7,Defocus blur,0140,1
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_3_frame_0140.jpg,video7,Defocus blur,0140,3
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_4_frame_0150.jpg,video7,Defocus blur,0150,4
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_4_frame_0160.jpg,video7,Defocus blur,0160,4
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_2_frame_0170.jpg,video7,Defocus blur,0170,2
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_1_frame_0150.jpg,video7,Defocus blur,0150,1
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_1_frame_0160.jpg,video7,Defocus blur,0160,1
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_3_frame_0150.jpg,video7,Defocus blur,0150,3
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_3_frame_0160.jpg,video7,Defocus blur,0160,3
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_4_frame_0170.jpg,video7,Defocus blur,0170,4
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_2_frame_0180.jpg,video7,Defocus blur,0180,2
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_2_frame_0190.jpg,video7,Defocus blur,0190,2
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_3_frame_0170.jpg,video7,Defocus blur,0170,3
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_3_frame_0180.jpg,video7,Defocus blur,0180,3
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_1_frame_0170.jpg,video7,Defocus blur,0170,1
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_1_frame_0180.jpg,video7,Defocus blur,0180,1
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_4_frame_0180.jpg,video7,Defocus blur,0180,4
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_4_frame_0190.jpg,video7,Defocus blur,0190,4
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_3_frame_0190.jpg,video7,Defocus blur,0190,3
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_2_frame_0200.jpg,video7,Defocus blur,0200,2
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_2_frame_0210.jpg,video7,Defocus blur,0210,2
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_1_frame_0190.jpg,video7,Defocus blur,0190,1
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_4_frame_0200.jpg,video7,Defocus blur,0200,4
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_4_frame_0210.jpg,video7,Defocus blur,0210,4
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_3_frame_0200.jpg,video7,Defocus blur,0200,3
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_3_frame_0210.jpg,video7,Defocus blur,0210,3
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_2_frame_0220.jpg,video7,Defocus blur,0220,2
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_1_frame_0200.jpg,video7,Defocus blur,0200,1
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_1_frame_0210.jpg,video7,Defocus blur,0210,1
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_4_frame_0220.jpg,video7,Defocus blur,0220,4
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_2_frame_0230.jpg,video7,Defocus blur,0230,2
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_2_frame_0240.jpg,video7,Defocus blur,0240,2
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_3_frame_0220.jpg,video7,Defocus blur,0220,3
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_1_frame_0220.jpg,video7,Defocus blur,0220,1
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_4_frame_0230.jpg,video7,Defocus blur,0230,4
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_4_frame_0240.jpg,video7,Defocus blur,0240,4
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_3_frame_0230.jpg,video7,Defocus blur,0230,3
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_3_frame_0240.jpg,video7,Defocus blur,0240,3
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_2_frame_0250.jpg,video7,Defocus blur,0250,2
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_1_frame_0230.jpg,video7,Defocus blur,0230,1
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_1_frame_0240.jpg,video7,Defocus blur,0240,1
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_4_frame_0250.jpg,video7,Defocus blur,0250,4
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_3_frame_0250.jpg,video7,Defocus blur,0250,3
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_3_frame_0260.jpg,video7,Defocus blur,0260,3
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_1_frame_0250.jpg,video7,Defocus blur,0250,1
+../dataset/LVQ_processed_frames/test/Defocus blur/video7_1_frame_0260.jpg,video7,Defocus blur,0260,1
+../dataset/LVQ_processed_frames/test/Motion blur/video7_1_frame_0250.jpg,video7,Motion blur,0250,1
+../dataset/LVQ_processed_frames/test/Motion blur/video7_1_frame_0260.jpg,video7,Motion blur,0260,1
+../dataset/LVQ_processed_frames/test/Motion blur/video7_1_frame_0270.jpg,video7,Motion blur,0270,1
+../dataset/LVQ_processed_frames/test/Motion blur/video7_2_frame_0000.jpg,video7,Motion blur,0000,2
+../dataset/LVQ_processed_frames/test/Motion blur/video7_3_frame_0270.jpg,video7,Motion blur,0270,3
+../dataset/LVQ_processed_frames/test/Motion blur/video7_4_frame_0000.jpg,video7,Motion blur,0000,4
+../dataset/LVQ_processed_frames/test/Motion blur/video7_2_frame_0010.jpg,video7,Motion blur,0010,2
+../dataset/LVQ_processed_frames/test/Motion blur/video7_4_frame_0010.jpg,video7,Motion blur,0010,4
+../dataset/LVQ_processed_frames/test/Motion blur/video7_1_frame_0000.jpg,video7,Motion blur,0000,1
+../dataset/LVQ_processed_frames/test/Motion blur/video7_2_frame_0260.jpg,video7,Motion blur,0260,2
+../dataset/LVQ_processed_frames/test/Motion blur/video7_2_frame_0270.jpg,video7,Motion blur,0270,2
+../dataset/LVQ_processed_frames/test/Motion blur/video7_3_frame_0000.jpg,video7,Motion blur,0000,3
+../dataset/LVQ_processed_frames/test/Motion blur/video7_4_frame_0260.jpg,video7,Motion blur,0260,4
+../dataset/LVQ_processed_frames/test/Motion blur/video7_4_frame_0270.jpg,video7,Motion blur,0270,4
+../dataset/LVQ_processed_frames/test/Motion blur/video7_3_frame_0010.jpg,video7,Motion blur,0010,3
+../dataset/LVQ_processed_frames/test/Motion blur/video7_3_frame_0020.jpg,video7,Motion blur,0020,3
+../dataset/LVQ_processed_frames/test/Motion blur/video7_1_frame_0010.jpg,video7,Motion blur,0010,1
+../dataset/LVQ_processed_frames/test/Motion blur/video7_1_frame_0020.jpg,video7,Motion blur,0020,1
+../dataset/LVQ_processed_frames/test/Motion blur/video7_2_frame_0020.jpg,video7,Motion blur,0020,2
+../dataset/LVQ_processed_frames/test/Motion blur/video7_2_frame_0030.jpg,video7,Motion blur,0030,2
+../dataset/LVQ_processed_frames/test/Motion blur/video7_4_frame_0020.jpg,video7,Motion blur,0020,4
+../dataset/LVQ_processed_frames/test/Motion blur/video7_4_frame_0030.jpg,video7,Motion blur,0030,4
+../dataset/LVQ_processed_frames/test/Motion blur/video7_3_frame_0030.jpg,video7,Motion blur,0030,3
+../dataset/LVQ_processed_frames/test/Motion blur/video7_4_frame_0040.jpg,video7,Motion blur,0040,4
+../dataset/LVQ_processed_frames/test/Motion blur/video7_4_frame_0050.jpg,video7,Motion blur,0050,4
+../dataset/LVQ_processed_frames/test/Motion blur/video7_1_frame_0030.jpg,video7,Motion blur,0030,1
+../dataset/LVQ_processed_frames/test/Motion blur/video7_2_frame_0040.jpg,video7,Motion blur,0040,2
+../dataset/LVQ_processed_frames/test/Motion blur/video7_4_frame_0060.jpg,video7,Motion blur,0060,4
+../dataset/LVQ_processed_frames/test/Motion blur/video7_1_frame_0040.jpg,video7,Motion blur,0040,1
+../dataset/LVQ_processed_frames/test/Motion blur/video7_1_frame_0050.jpg,video7,Motion blur,0050,1
+../dataset/LVQ_processed_frames/test/Motion blur/video7_3_frame_0040.jpg,video7,Motion blur,0040,3
+../dataset/LVQ_processed_frames/test/Motion blur/video7_3_frame_0050.jpg,video7,Motion blur,0050,3
+../dataset/LVQ_processed_frames/test/Motion blur/video7_2_frame_0060.jpg,video7,Motion blur,0060,2
+../dataset/LVQ_processed_frames/test/Motion blur/video7_1_frame_0060.jpg,video7,Motion blur,0060,1
+../dataset/LVQ_processed_frames/test/Motion blur/video7_1_frame_0070.jpg,video7,Motion blur,0070,1
+../dataset/LVQ_processed_frames/test/Motion blur/video7_4_frame_0070.jpg,video7,Motion blur,0070,4
+../dataset/LVQ_processed_frames/test/Motion blur/video7_4_frame_0080.jpg,video7,Motion blur,0080,4
+../dataset/LVQ_processed_frames/test/Motion blur/video7_3_frame_0060.jpg,video7,Motion blur,0060,3
+../dataset/LVQ_processed_frames/test/Motion blur/video7_2_frame_0070.jpg,video7,Motion blur,0070,2
+../dataset/LVQ_processed_frames/test/Motion blur/video7_2_frame_0080.jpg,video7,Motion blur,0080,2
+../dataset/LVQ_processed_frames/test/Motion blur/video7_4_frame_0090.jpg,video7,Motion blur,0090,4
+../dataset/LVQ_processed_frames/test/Motion blur/video7_1_frame_0080.jpg,video7,Motion blur,0080,1
+../dataset/LVQ_processed_frames/test/Motion blur/video7_3_frame_0070.jpg,video7,Motion blur,0070,3
+../dataset/LVQ_processed_frames/test/Motion blur/video7_3_frame_0080.jpg,video7,Motion blur,0080,3
+../dataset/LVQ_processed_frames/test/Motion blur/video7_2_frame_0090.jpg,video7,Motion blur,0090,2
+../dataset/LVQ_processed_frames/test/Motion blur/video7_4_frame_0100.jpg,video7,Motion blur,0100,4
+../dataset/LVQ_processed_frames/test/Motion blur/video7_4_frame_0110.jpg,video7,Motion blur,0110,4
+../dataset/LVQ_processed_frames/test/Motion blur/video7_1_frame_0090.jpg,video7,Motion blur,0090,1
+../dataset/LVQ_processed_frames/test/Motion blur/video7_1_frame_0100.jpg,video7,Motion blur,0100,1
+../dataset/LVQ_processed_frames/test/Motion blur/video7_3_frame_0090.jpg,video7,Motion blur,0090,3
+../dataset/LVQ_processed_frames/test/Motion blur/video7_3_frame_0100.jpg,video7,Motion blur,0100,3
+../dataset/LVQ_processed_frames/test/Motion blur/video7_2_frame_0100.jpg,video7,Motion blur,0100,2
+../dataset/LVQ_processed_frames/test/Motion blur/video7_2_frame_0110.jpg,video7,Motion blur,0110,2
+../dataset/LVQ_processed_frames/test/Motion blur/video7_4_frame_0120.jpg,video7,Motion blur,0120,4
+../dataset/LVQ_processed_frames/test/Motion blur/video7_4_frame_0130.jpg,video7,Motion blur,0130,4
+../dataset/LVQ_processed_frames/test/Motion blur/video7_1_frame_0110.jpg,video7,Motion blur,0110,1
+../dataset/LVQ_processed_frames/test/Motion blur/video7_3_frame_0110.jpg,video7,Motion blur,0110,3
+../dataset/LVQ_processed_frames/test/Motion blur/video7_2_frame_0120.jpg,video7,Motion blur,0120,2
+../dataset/LVQ_processed_frames/test/Motion blur/video7_4_frame_0140.jpg,video7,Motion blur,0140,4
+../dataset/LVQ_processed_frames/test/Motion blur/video7_1_frame_0120.jpg,video7,Motion blur,0120,1
+../dataset/LVQ_processed_frames/test/Motion blur/video7_1_frame_0130.jpg,video7,Motion blur,0130,1
+../dataset/LVQ_processed_frames/test/Motion blur/video7_3_frame_0120.jpg,video7,Motion blur,0120,3
+../dataset/LVQ_processed_frames/test/Motion blur/video7_3_frame_0130.jpg,video7,Motion blur,0130,3
+../dataset/LVQ_processed_frames/test/Motion blur/video7_2_frame_0140.jpg,video7,Motion blur,0140,2
+../dataset/LVQ_processed_frames/test/Motion blur/video7_4_frame_0150.jpg,video7,Motion blur,0150,4
+../dataset/LVQ_processed_frames/test/Motion blur/video7_4_frame_0160.jpg,video7,Motion blur,0160,4
+../dataset/LVQ_processed_frames/test/Motion blur/video7_1_frame_0140.jpg,video7,Motion blur,0140,1
+../dataset/LVQ_processed_frames/test/Motion blur/video7_1_frame_0150.jpg,video7,Motion blur,0150,1
+../dataset/LVQ_processed_frames/test/Motion blur/video7_3_frame_0140.jpg,video7,Motion blur,0140,3
+../dataset/LVQ_processed_frames/test/Motion blur/video7_2_frame_0150.jpg,video7,Motion blur,0150,2
+../dataset/LVQ_processed_frames/test/Motion blur/video7_2_frame_0160.jpg,video7,Motion blur,0160,2
+../dataset/LVQ_processed_frames/test/Motion blur/video7_4_frame_0170.jpg,video7,Motion blur,0170,4
+../dataset/LVQ_processed_frames/test/Motion blur/video7_1_frame_0160.jpg,video7,Motion blur,0160,1
+../dataset/LVQ_processed_frames/test/Motion blur/video7_3_frame_0150.jpg,video7,Motion blur,0150,3
+../dataset/LVQ_processed_frames/test/Motion blur/video7_3_frame_0160.jpg,video7,Motion blur,0160,3
+../dataset/LVQ_processed_frames/test/Motion blur/video7_2_frame_0170.jpg,video7,Motion blur,0170,2
+../dataset/LVQ_processed_frames/test/Motion blur/video7_4_frame_0180.jpg,video7,Motion blur,0180,4
+../dataset/LVQ_processed_frames/test/Motion blur/video7_4_frame_0190.jpg,video7,Motion blur,0190,4
+../dataset/LVQ_processed_frames/test/Motion blur/video7_1_frame_0170.jpg,video7,Motion blur,0170,1
+../dataset/LVQ_processed_frames/test/Motion blur/video7_1_frame_0180.jpg,video7,Motion blur,0180,1
+../dataset/LVQ_processed_frames/test/Motion blur/video7_3_frame_0170.jpg,video7,Motion blur,0170,3
+../dataset/LVQ_processed_frames/test/Motion blur/video7_3_frame_0180.jpg,video7,Motion blur,0180,3
+../dataset/LVQ_processed_frames/test/Motion blur/video7_2_frame_0180.jpg,video7,Motion blur,0180,2
+../dataset/LVQ_processed_frames/test/Motion blur/video7_2_frame_0190.jpg,video7,Motion blur,0190,2
+../dataset/LVQ_processed_frames/test/Motion blur/video7_4_frame_0200.jpg,video7,Motion blur,0200,4
+../dataset/LVQ_processed_frames/test/Motion blur/video7_4_frame_0210.jpg,video7,Motion blur,0210,4
+../dataset/LVQ_processed_frames/test/Motion blur/video7_1_frame_0190.jpg,video7,Motion blur,0190,1
+../dataset/LVQ_processed_frames/test/Motion blur/video7_3_frame_0190.jpg,video7,Motion blur,0190,3
+../dataset/LVQ_processed_frames/test/Motion blur/video7_2_frame_0200.jpg,video7,Motion blur,0200,2
+../dataset/LVQ_processed_frames/test/Motion blur/video7_4_frame_0220.jpg,video7,Motion blur,0220,4
+../dataset/LVQ_processed_frames/test/Motion blur/video7_1_frame_0200.jpg,video7,Motion blur,0200,1
+../dataset/LVQ_processed_frames/test/Motion blur/video7_1_frame_0210.jpg,video7,Motion blur,0210,1
+../dataset/LVQ_processed_frames/test/Motion blur/video7_3_frame_0200.jpg,video7,Motion blur,0200,3
+../dataset/LVQ_processed_frames/test/Motion blur/video7_3_frame_0210.jpg,video7,Motion blur,0210,3
+../dataset/LVQ_processed_frames/test/Motion blur/video7_2_frame_0220.jpg,video7,Motion blur,0220,2
+../dataset/LVQ_processed_frames/test/Motion blur/video7_4_frame_0230.jpg,video7,Motion blur,0230,4
+../dataset/LVQ_processed_frames/test/Motion blur/video7_4_frame_0240.jpg,video7,Motion blur,0240,4
+../dataset/LVQ_processed_frames/test/Motion blur/video7_1_frame_0220.jpg,video7,Motion blur,0220,1
+../dataset/LVQ_processed_frames/test/Motion blur/video7_1_frame_0230.jpg,video7,Motion blur,0230,1
+../dataset/LVQ_processed_frames/test/Motion blur/video7_3_frame_0220.jpg,video7,Motion blur,0220,3
+../dataset/LVQ_processed_frames/test/Motion blur/video7_2_frame_0230.jpg,video7,Motion blur,0230,2
+../dataset/LVQ_processed_frames/test/Motion blur/video7_2_frame_0240.jpg,video7,Motion blur,0240,2
+../dataset/LVQ_processed_frames/test/Motion blur/video7_2_frame_0050.jpg,video7,Motion blur,0050,2
+../dataset/LVQ_processed_frames/test/Motion blur/video7_2_frame_0130.jpg,video7,Motion blur,0130,2
+../dataset/LVQ_processed_frames/test/Motion blur/video7_2_frame_0210.jpg,video7,Motion blur,0210,2
+../dataset/LVQ_processed_frames/test/Motion blur/video7_4_frame_0250.jpg,video7,Motion blur,0250,4
+../dataset/LVQ_processed_frames/test/Motion blur/video7_1_frame_0240.jpg,video7,Motion blur,0240,1
+../dataset/LVQ_processed_frames/test/Motion blur/video7_3_frame_0230.jpg,video7,Motion blur,0230,3
+../dataset/LVQ_processed_frames/test/Motion blur/video7_3_frame_0240.jpg,video7,Motion blur,0240,3
+../dataset/LVQ_processed_frames/test/Motion blur/video7_2_frame_0250.jpg,video7,Motion blur,0250,2
+../dataset/LVQ_processed_frames/test/Motion blur/video7_3_frame_0250.jpg,video7,Motion blur,0250,3
+../dataset/LVQ_processed_frames/test/Motion blur/video7_3_frame_0260.jpg,video7,Motion blur,0260,3
+../dataset/LVQ_processed_frames/test/Smoke/video7_1_frame_0270.jpg,video7,Smoke,0270,1
+../dataset/LVQ_processed_frames/test/Smoke/video7_2_frame_0000.jpg,video7,Smoke,0000,2
+../dataset/LVQ_processed_frames/test/Smoke/video7_3_frame_0250.jpg,video7,Smoke,0250,3
+../dataset/LVQ_processed_frames/test/Smoke/video7_3_frame_0260.jpg,video7,Smoke,0260,3
+../dataset/LVQ_processed_frames/test/Smoke/video7_3_frame_0270.jpg,video7,Smoke,0270,3
+../dataset/LVQ_processed_frames/test/Smoke/video7_4_frame_0000.jpg,video7,Smoke,0000,4
+../dataset/LVQ_processed_frames/test/Smoke/video7_2_frame_0010.jpg,video7,Smoke,0010,2
+../dataset/LVQ_processed_frames/test/Smoke/video7_4_frame_0010.jpg,video7,Smoke,0010,4
+../dataset/LVQ_processed_frames/test/Smoke/video7_1_frame_0000.jpg,video7,Smoke,0000,1
+../dataset/LVQ_processed_frames/test/Smoke/video7_2_frame_0260.jpg,video7,Smoke,0260,2
+../dataset/LVQ_processed_frames/test/Smoke/video7_2_frame_0270.jpg,video7,Smoke,0270,2
+../dataset/LVQ_processed_frames/test/Smoke/video7_3_frame_0000.jpg,video7,Smoke,0000,3
+../dataset/LVQ_processed_frames/test/Smoke/video7_4_frame_0260.jpg,video7,Smoke,0260,4
+../dataset/LVQ_processed_frames/test/Smoke/video7_4_frame_0270.jpg,video7,Smoke,0270,4
+../dataset/LVQ_processed_frames/test/Smoke/video7_1_frame_0070.jpg,video7,Smoke,0070,1
+../dataset/LVQ_processed_frames/test/Smoke/video7_1_frame_0010.jpg,video7,Smoke,0010,1
+../dataset/LVQ_processed_frames/test/Smoke/video7_1_frame_0020.jpg,video7,Smoke,0020,1
+../dataset/LVQ_processed_frames/test/Smoke/video7_3_frame_0040.jpg,video7,Smoke,0040,3
+../dataset/LVQ_processed_frames/test/Smoke/video7_3_frame_0120.jpg,video7,Smoke,0120,3
+../dataset/LVQ_processed_frames/test/Smoke/video7_3_frame_0200.jpg,video7,Smoke,0200,3
+../dataset/LVQ_processed_frames/test/Smoke/video7_2_frame_0020.jpg,video7,Smoke,0020,2
+../dataset/LVQ_processed_frames/test/Smoke/video7_2_frame_0030.jpg,video7,Smoke,0030,2
+../dataset/LVQ_processed_frames/test/Smoke/video7_4_frame_0020.jpg,video7,Smoke,0020,4
+../dataset/LVQ_processed_frames/test/Smoke/video7_4_frame_0030.jpg,video7,Smoke,0030,4
+../dataset/LVQ_processed_frames/test/Smoke/video7_3_frame_0010.jpg,video7,Smoke,0010,3
+../dataset/LVQ_processed_frames/test/Smoke/video7_3_frame_0020.jpg,video7,Smoke,0020,3
+../dataset/LVQ_processed_frames/test/Smoke/video7_1_frame_0030.jpg,video7,Smoke,0030,1
+../dataset/LVQ_processed_frames/test/Smoke/video7_2_frame_0040.jpg,video7,Smoke,0040,2
+../dataset/LVQ_processed_frames/test/Smoke/video7_2_frame_0050.jpg,video7,Smoke,0050,2
+../dataset/LVQ_processed_frames/test/Smoke/video7_4_frame_0040.jpg,video7,Smoke,0040,4
+../dataset/LVQ_processed_frames/test/Smoke/video7_4_frame_0050.jpg,video7,Smoke,0050,4
+../dataset/LVQ_processed_frames/test/Smoke/video7_3_frame_0030.jpg,video7,Smoke,0030,3
+../dataset/LVQ_processed_frames/test/Smoke/video7_2_frame_0060.jpg,video7,Smoke,0060,2
+../dataset/LVQ_processed_frames/test/Smoke/video7_4_frame_0060.jpg,video7,Smoke,0060,4
+../dataset/LVQ_processed_frames/test/Smoke/video7_1_frame_0040.jpg,video7,Smoke,0040,1
+../dataset/LVQ_processed_frames/test/Smoke/video7_1_frame_0050.jpg,video7,Smoke,0050,1
+../dataset/LVQ_processed_frames/test/Smoke/video7_3_frame_0050.jpg,video7,Smoke,0050,3
+../dataset/LVQ_processed_frames/test/Smoke/video7_4_frame_0070.jpg,video7,Smoke,0070,4
+../dataset/LVQ_processed_frames/test/Smoke/video7_4_frame_0080.jpg,video7,Smoke,0080,4
+../dataset/LVQ_processed_frames/test/Smoke/video7_2_frame_0070.jpg,video7,Smoke,0070,2
+../dataset/LVQ_processed_frames/test/Smoke/video7_2_frame_0080.jpg,video7,Smoke,0080,2
+../dataset/LVQ_processed_frames/test/Smoke/video7_1_frame_0060.jpg,video7,Smoke,0060,1
+../dataset/LVQ_processed_frames/test/Smoke/video7_3_frame_0060.jpg,video7,Smoke,0060,3
+../dataset/LVQ_processed_frames/test/Smoke/video7_3_frame_0070.jpg,video7,Smoke,0070,3
+../dataset/LVQ_processed_frames/test/Smoke/video7_4_frame_0090.jpg,video7,Smoke,0090,4
+../dataset/LVQ_processed_frames/test/Smoke/video7_2_frame_0090.jpg,video7,Smoke,0090,2
+../dataset/LVQ_processed_frames/test/Smoke/video7_1_frame_0080.jpg,video7,Smoke,0080,1
+../dataset/LVQ_processed_frames/test/Smoke/video7_3_frame_0080.jpg,video7,Smoke,0080,3
+../dataset/LVQ_processed_frames/test/Smoke/video7_4_frame_0100.jpg,video7,Smoke,0100,4
+../dataset/LVQ_processed_frames/test/Smoke/video7_4_frame_0110.jpg,video7,Smoke,0110,4
+../dataset/LVQ_processed_frames/test/Smoke/video7_2_frame_0100.jpg,video7,Smoke,0100,2
+../dataset/LVQ_processed_frames/test/Smoke/video7_2_frame_0110.jpg,video7,Smoke,0110,2
+../dataset/LVQ_processed_frames/test/Smoke/video7_1_frame_0090.jpg,video7,Smoke,0090,1
+../dataset/LVQ_processed_frames/test/Smoke/video7_1_frame_0100.jpg,video7,Smoke,0100,1
+../dataset/LVQ_processed_frames/test/Smoke/video7_3_frame_0090.jpg,video7,Smoke,0090,3
+../dataset/LVQ_processed_frames/test/Smoke/video7_3_frame_0100.jpg,video7,Smoke,0100,3
+../dataset/LVQ_processed_frames/test/Smoke/video7_2_frame_0120.jpg,video7,Smoke,0120,2
+../dataset/LVQ_processed_frames/test/Smoke/video7_2_frame_0130.jpg,video7,Smoke,0130,2
+../dataset/LVQ_processed_frames/test/Smoke/video7_4_frame_0120.jpg,video7,Smoke,0120,4
+../dataset/LVQ_processed_frames/test/Smoke/video7_4_frame_0130.jpg,video7,Smoke,0130,4
+../dataset/LVQ_processed_frames/test/Smoke/video7_1_frame_0110.jpg,video7,Smoke,0110,1
+../dataset/LVQ_processed_frames/test/Smoke/video7_3_frame_0110.jpg,video7,Smoke,0110,3
+../dataset/LVQ_processed_frames/test/Smoke/video7_2_frame_0140.jpg,video7,Smoke,0140,2
+../dataset/LVQ_processed_frames/test/Smoke/video7_4_frame_0140.jpg,video7,Smoke,0140,4
+../dataset/LVQ_processed_frames/test/Smoke/video7_1_frame_0120.jpg,video7,Smoke,0120,1
+../dataset/LVQ_processed_frames/test/Smoke/video7_1_frame_0130.jpg,video7,Smoke,0130,1
+../dataset/LVQ_processed_frames/test/Smoke/video7_3_frame_0130.jpg,video7,Smoke,0130,3
+../dataset/LVQ_processed_frames/test/Smoke/video7_2_frame_0150.jpg,video7,Smoke,0150,2
+../dataset/LVQ_processed_frames/test/Smoke/video7_2_frame_0160.jpg,video7,Smoke,0160,2
+../dataset/LVQ_processed_frames/test/Smoke/video7_4_frame_0150.jpg,video7,Smoke,0150,4
+../dataset/LVQ_processed_frames/test/Smoke/video7_4_frame_0160.jpg,video7,Smoke,0160,4
+../dataset/LVQ_processed_frames/test/Smoke/video7_1_frame_0140.jpg,video7,Smoke,0140,1
+../dataset/LVQ_processed_frames/test/Smoke/video7_3_frame_0140.jpg,video7,Smoke,0140,3
+../dataset/LVQ_processed_frames/test/Smoke/video7_3_frame_0150.jpg,video7,Smoke,0150,3
+../dataset/LVQ_processed_frames/test/Smoke/video7_4_frame_0170.jpg,video7,Smoke,0170,4
+../dataset/LVQ_processed_frames/test/Smoke/video7_2_frame_0170.jpg,video7,Smoke,0170,2
+../dataset/LVQ_processed_frames/test/Smoke/video7_1_frame_0160.jpg,video7,Smoke,0160,1
+../dataset/LVQ_processed_frames/test/Smoke/video7_3_frame_0160.jpg,video7,Smoke,0160,3
+../dataset/LVQ_processed_frames/test/Smoke/video7_2_frame_0180.jpg,video7,Smoke,0180,2
+../dataset/LVQ_processed_frames/test/Smoke/video7_2_frame_0190.jpg,video7,Smoke,0190,2
+../dataset/LVQ_processed_frames/test/Smoke/video7_1_frame_0150.jpg,video7,Smoke,0150,1
+../dataset/LVQ_processed_frames/test/Smoke/video7_1_frame_0230.jpg,video7,Smoke,0230,1
+../dataset/LVQ_processed_frames/test/Smoke/video7_4_frame_0180.jpg,video7,Smoke,0180,4
+../dataset/LVQ_processed_frames/test/Smoke/video7_4_frame_0190.jpg,video7,Smoke,0190,4
+../dataset/LVQ_processed_frames/test/Smoke/video7_1_frame_0170.jpg,video7,Smoke,0170,1
+../dataset/LVQ_processed_frames/test/Smoke/video7_1_frame_0180.jpg,video7,Smoke,0180,1
+../dataset/LVQ_processed_frames/test/Smoke/video7_3_frame_0170.jpg,video7,Smoke,0170,3
+../dataset/LVQ_processed_frames/test/Smoke/video7_3_frame_0180.jpg,video7,Smoke,0180,3
+../dataset/LVQ_processed_frames/test/Smoke/video7_2_frame_0200.jpg,video7,Smoke,0200,2
+../dataset/LVQ_processed_frames/test/Smoke/video7_2_frame_0210.jpg,video7,Smoke,0210,2
+../dataset/LVQ_processed_frames/test/Smoke/video7_1_frame_0190.jpg,video7,Smoke,0190,1
+../dataset/LVQ_processed_frames/test/Smoke/video7_4_frame_0200.jpg,video7,Smoke,0200,4
+../dataset/LVQ_processed_frames/test/Smoke/video7_4_frame_0210.jpg,video7,Smoke,0210,4
+../dataset/LVQ_processed_frames/test/Smoke/video7_3_frame_0190.jpg,video7,Smoke,0190,3
+../dataset/LVQ_processed_frames/test/Smoke/video7_2_frame_0220.jpg,video7,Smoke,0220,2
+../dataset/LVQ_processed_frames/test/Smoke/video7_4_frame_0220.jpg,video7,Smoke,0220,4
+../dataset/LVQ_processed_frames/test/Smoke/video7_1_frame_0200.jpg,video7,Smoke,0200,1
+../dataset/LVQ_processed_frames/test/Smoke/video7_1_frame_0210.jpg,video7,Smoke,0210,1
+../dataset/LVQ_processed_frames/test/Smoke/video7_3_frame_0210.jpg,video7,Smoke,0210,3
+../dataset/LVQ_processed_frames/test/Smoke/video7_2_frame_0230.jpg,video7,Smoke,0230,2
+../dataset/LVQ_processed_frames/test/Smoke/video7_2_frame_0240.jpg,video7,Smoke,0240,2
+../dataset/LVQ_processed_frames/test/Smoke/video7_1_frame_0220.jpg,video7,Smoke,0220,1
+../dataset/LVQ_processed_frames/test/Smoke/video7_4_frame_0230.jpg,video7,Smoke,0230,4
+../dataset/LVQ_processed_frames/test/Smoke/video7_4_frame_0240.jpg,video7,Smoke,0240,4
+../dataset/LVQ_processed_frames/test/Smoke/video7_3_frame_0220.jpg,video7,Smoke,0220,3
+../dataset/LVQ_processed_frames/test/Smoke/video7_3_frame_0230.jpg,video7,Smoke,0230,3
+../dataset/LVQ_processed_frames/test/Smoke/video7_2_frame_0250.jpg,video7,Smoke,0250,2
+../dataset/LVQ_processed_frames/test/Smoke/video7_1_frame_0240.jpg,video7,Smoke,0240,1
+../dataset/LVQ_processed_frames/test/Smoke/video7_3_frame_0240.jpg,video7,Smoke,0240,3
+../dataset/LVQ_processed_frames/test/Smoke/video7_4_frame_0250.jpg,video7,Smoke,0250,4
+../dataset/LVQ_processed_frames/test/Smoke/video7_1_frame_0250.jpg,video7,Smoke,0250,1
+../dataset/LVQ_processed_frames/test/Smoke/video7_1_frame_0260.jpg,video7,Smoke,0260,1
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_2_frame_0260.jpg,video7,Uneven_illumination,0260,2
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_2_frame_0270.jpg,video7,Uneven_illumination,0270,2
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_1_frame_0000.jpg,video7,Uneven_illumination,0000,1
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_3_frame_0260.jpg,video7,Uneven_illumination,0260,3
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_3_frame_0270.jpg,video7,Uneven_illumination,0270,3
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_4_frame_0000.jpg,video7,Uneven_illumination,0000,4
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_4_frame_0260.jpg,video7,Uneven_illumination,0260,4
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_4_frame_0270.jpg,video7,Uneven_illumination,0270,4
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_1_frame_0270.jpg,video7,Uneven_illumination,0270,1
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_2_frame_0000.jpg,video7,Uneven_illumination,0000,2
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_3_frame_0010.jpg,video7,Uneven_illumination,0010,3
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_1_frame_0010.jpg,video7,Uneven_illumination,0010,1
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_2_frame_0010.jpg,video7,Uneven_illumination,0010,2
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_4_frame_0010.jpg,video7,Uneven_illumination,0010,4
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_3_frame_0160.jpg,video7,Uneven_illumination,0160,3
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_3_frame_0240.jpg,video7,Uneven_illumination,0240,3
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_4_frame_0050.jpg,video7,Uneven_illumination,0050,4
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_4_frame_0130.jpg,video7,Uneven_illumination,0130,4
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_4_frame_0210.jpg,video7,Uneven_illumination,0210,4
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_3_frame_0020.jpg,video7,Uneven_illumination,0020,3
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_3_frame_0030.jpg,video7,Uneven_illumination,0030,3
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_1_frame_0030.jpg,video7,Uneven_illumination,0030,1
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_4_frame_0020.jpg,video7,Uneven_illumination,0020,4
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_4_frame_0030.jpg,video7,Uneven_illumination,0030,4
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_2_frame_0020.jpg,video7,Uneven_illumination,0020,2
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_2_frame_0030.jpg,video7,Uneven_illumination,0030,2
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_3_frame_0040.jpg,video7,Uneven_illumination,0040,3
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_4_frame_0040.jpg,video7,Uneven_illumination,0040,4
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_1_frame_0040.jpg,video7,Uneven_illumination,0040,1
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_1_frame_0050.jpg,video7,Uneven_illumination,0050,1
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_2_frame_0040.jpg,video7,Uneven_illumination,0040,2
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_2_frame_0050.jpg,video7,Uneven_illumination,0050,2
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_3_frame_0050.jpg,video7,Uneven_illumination,0050,3
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_3_frame_0060.jpg,video7,Uneven_illumination,0060,3
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_4_frame_0060.jpg,video7,Uneven_illumination,0060,4
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_1_frame_0060.jpg,video7,Uneven_illumination,0060,1
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_2_frame_0060.jpg,video7,Uneven_illumination,0060,2
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_3_frame_0070.jpg,video7,Uneven_illumination,0070,3
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_4_frame_0070.jpg,video7,Uneven_illumination,0070,4
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_4_frame_0080.jpg,video7,Uneven_illumination,0080,4
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_2_frame_0070.jpg,video7,Uneven_illumination,0070,2
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_2_frame_0080.jpg,video7,Uneven_illumination,0080,2
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_1_frame_0070.jpg,video7,Uneven_illumination,0070,1
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_1_frame_0080.jpg,video7,Uneven_illumination,0080,1
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_3_frame_0090.jpg,video7,Uneven_illumination,0090,3
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_4_frame_0090.jpg,video7,Uneven_illumination,0090,4
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_1_frame_0100.jpg,video7,Uneven_illumination,0100,1
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_1_frame_0180.jpg,video7,Uneven_illumination,0180,1
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_1_frame_0260.jpg,video7,Uneven_illumination,0260,1
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_2_frame_0090.jpg,video7,Uneven_illumination,0090,2
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_1_frame_0090.jpg,video7,Uneven_illumination,0090,1
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_3_frame_0100.jpg,video7,Uneven_illumination,0100,3
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_3_frame_0110.jpg,video7,Uneven_illumination,0110,3
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_4_frame_0100.jpg,video7,Uneven_illumination,0100,4
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_4_frame_0110.jpg,video7,Uneven_illumination,0110,4
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_2_frame_0100.jpg,video7,Uneven_illumination,0100,2
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_2_frame_0110.jpg,video7,Uneven_illumination,0110,2
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_1_frame_0110.jpg,video7,Uneven_illumination,0110,1
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_3_frame_0120.jpg,video7,Uneven_illumination,0120,3
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_4_frame_0120.jpg,video7,Uneven_illumination,0120,4
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_1_frame_0120.jpg,video7,Uneven_illumination,0120,1
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_1_frame_0130.jpg,video7,Uneven_illumination,0130,1
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_2_frame_0120.jpg,video7,Uneven_illumination,0120,2
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_2_frame_0130.jpg,video7,Uneven_illumination,0130,2
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_3_frame_0130.jpg,video7,Uneven_illumination,0130,3
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_3_frame_0140.jpg,video7,Uneven_illumination,0140,3
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_4_frame_0140.jpg,video7,Uneven_illumination,0140,4
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_1_frame_0140.jpg,video7,Uneven_illumination,0140,1
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_2_frame_0140.jpg,video7,Uneven_illumination,0140,2
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_3_frame_0150.jpg,video7,Uneven_illumination,0150,3
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_4_frame_0150.jpg,video7,Uneven_illumination,0150,4
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_4_frame_0160.jpg,video7,Uneven_illumination,0160,4
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_1_frame_0150.jpg,video7,Uneven_illumination,0150,1
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_1_frame_0160.jpg,video7,Uneven_illumination,0160,1
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_2_frame_0150.jpg,video7,Uneven_illumination,0150,2
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_2_frame_0160.jpg,video7,Uneven_illumination,0160,2
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_3_frame_0170.jpg,video7,Uneven_illumination,0170,3
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_4_frame_0170.jpg,video7,Uneven_illumination,0170,4
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_3_frame_0000.jpg,video7,Uneven_illumination,0000,3
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_3_frame_0080.jpg,video7,Uneven_illumination,0080,3
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_1_frame_0170.jpg,video7,Uneven_illumination,0170,1
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_2_frame_0170.jpg,video7,Uneven_illumination,0170,2
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_3_frame_0180.jpg,video7,Uneven_illumination,0180,3
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_3_frame_0190.jpg,video7,Uneven_illumination,0190,3
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_4_frame_0180.jpg,video7,Uneven_illumination,0180,4
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_4_frame_0190.jpg,video7,Uneven_illumination,0190,4
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_1_frame_0190.jpg,video7,Uneven_illumination,0190,1
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_2_frame_0180.jpg,video7,Uneven_illumination,0180,2
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_2_frame_0190.jpg,video7,Uneven_illumination,0190,2
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_3_frame_0200.jpg,video7,Uneven_illumination,0200,3
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_4_frame_0200.jpg,video7,Uneven_illumination,0200,4
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_1_frame_0200.jpg,video7,Uneven_illumination,0200,1
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_1_frame_0210.jpg,video7,Uneven_illumination,0210,1
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_1_frame_0020.jpg,video7,Uneven_illumination,0020,1
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_2_frame_0200.jpg,video7,Uneven_illumination,0200,2
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_2_frame_0210.jpg,video7,Uneven_illumination,0210,2
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_3_frame_0210.jpg,video7,Uneven_illumination,0210,3
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_3_frame_0220.jpg,video7,Uneven_illumination,0220,3
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_4_frame_0220.jpg,video7,Uneven_illumination,0220,4
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_1_frame_0220.jpg,video7,Uneven_illumination,0220,1
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_2_frame_0220.jpg,video7,Uneven_illumination,0220,2
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_3_frame_0230.jpg,video7,Uneven_illumination,0230,3
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_4_frame_0230.jpg,video7,Uneven_illumination,0230,4
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_4_frame_0240.jpg,video7,Uneven_illumination,0240,4
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_1_frame_0230.jpg,video7,Uneven_illumination,0230,1
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_1_frame_0240.jpg,video7,Uneven_illumination,0240,1
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_2_frame_0230.jpg,video7,Uneven_illumination,0230,2
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_2_frame_0240.jpg,video7,Uneven_illumination,0240,2
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_3_frame_0250.jpg,video7,Uneven_illumination,0250,3
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_4_frame_0250.jpg,video7,Uneven_illumination,0250,4
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_1_frame_0250.jpg,video7,Uneven_illumination,0250,1
+../dataset/LVQ_processed_frames/test/Uneven_illumination/video7_2_frame_0250.jpg,video7,Uneven_illumination,0250,2
+../dataset/LVQ_processed_frames/test/WN/video7_3_frame_0250.jpg,video7,WN,0250,3
+../dataset/LVQ_processed_frames/test/WN/video7_3_frame_0260.jpg,video7,WN,0260,3
+../dataset/LVQ_processed_frames/test/WN/video7_3_frame_0270.jpg,video7,WN,0270,3
+../dataset/LVQ_processed_frames/test/WN/video7_1_frame_0000.jpg,video7,WN,0000,1
+../dataset/LVQ_processed_frames/test/WN/video7_1_frame_0270.jpg,video7,WN,0270,1
+../dataset/LVQ_processed_frames/test/WN/video7_2_frame_0000.jpg,video7,WN,0000,2
+../dataset/LVQ_processed_frames/test/WN/video7_4_frame_0260.jpg,video7,WN,0260,4
+../dataset/LVQ_processed_frames/test/WN/video7_4_frame_0270.jpg,video7,WN,0270,4
+../dataset/LVQ_processed_frames/test/WN/video7_2_frame_0270.jpg,video7,WN,0270,2
+../dataset/LVQ_processed_frames/test/WN/video7_3_frame_0000.jpg,video7,WN,0000,3
+../dataset/LVQ_processed_frames/test/WN/video7_1_frame_0010.jpg,video7,WN,0010,1
+../dataset/LVQ_processed_frames/test/WN/video7_1_frame_0020.jpg,video7,WN,0020,1
+../dataset/LVQ_processed_frames/test/WN/video7_4_frame_0010.jpg,video7,WN,0010,4
+../dataset/LVQ_processed_frames/test/WN/video7_2_frame_0010.jpg,video7,WN,0010,2
+../dataset/LVQ_processed_frames/test/WN/video7_2_frame_0020.jpg,video7,WN,0020,2
+../dataset/LVQ_processed_frames/test/WN/video7_4_frame_0000.jpg,video7,WN,0000,4
+../dataset/LVQ_processed_frames/test/WN/video7_3_frame_0010.jpg,video7,WN,0010,3
+../dataset/LVQ_processed_frames/test/WN/video7_3_frame_0020.jpg,video7,WN,0020,3
+../dataset/LVQ_processed_frames/test/WN/video7_1_frame_0030.jpg,video7,WN,0030,1
+../dataset/LVQ_processed_frames/test/WN/video7_4_frame_0020.jpg,video7,WN,0020,4
+../dataset/LVQ_processed_frames/test/WN/video7_4_frame_0030.jpg,video7,WN,0030,4
+../dataset/LVQ_processed_frames/test/WN/video7_2_frame_0030.jpg,video7,WN,0030,2
+../dataset/LVQ_processed_frames/test/WN/video7_2_frame_0040.jpg,video7,WN,0040,2
+../dataset/LVQ_processed_frames/test/WN/video7_3_frame_0030.jpg,video7,WN,0030,3
+../dataset/LVQ_processed_frames/test/WN/video7_1_frame_0040.jpg,video7,WN,0040,1
+../dataset/LVQ_processed_frames/test/WN/video7_1_frame_0050.jpg,video7,WN,0050,1
+../dataset/LVQ_processed_frames/test/WN/video7_4_frame_0040.jpg,video7,WN,0040,4
+../dataset/LVQ_processed_frames/test/WN/video7_2_frame_0050.jpg,video7,WN,0050,2
+../dataset/LVQ_processed_frames/test/WN/video7_3_frame_0040.jpg,video7,WN,0040,3
+../dataset/LVQ_processed_frames/test/WN/video7_3_frame_0050.jpg,video7,WN,0050,3
+../dataset/LVQ_processed_frames/test/WN/video7_1_frame_0060.jpg,video7,WN,0060,1
+../dataset/LVQ_processed_frames/test/WN/video7_4_frame_0050.jpg,video7,WN,0050,4
+../dataset/LVQ_processed_frames/test/WN/video7_4_frame_0060.jpg,video7,WN,0060,4
+../dataset/LVQ_processed_frames/test/WN/video7_2_frame_0060.jpg,video7,WN,0060,2
+../dataset/LVQ_processed_frames/test/WN/video7_2_frame_0070.jpg,video7,WN,0070,2
+../dataset/LVQ_processed_frames/test/WN/video7_3_frame_0060.jpg,video7,WN,0060,3
+../dataset/LVQ_processed_frames/test/WN/video7_1_frame_0070.jpg,video7,WN,0070,1
+../dataset/LVQ_processed_frames/test/WN/video7_1_frame_0080.jpg,video7,WN,0080,1
+../dataset/LVQ_processed_frames/test/WN/video7_4_frame_0070.jpg,video7,WN,0070,4
+../dataset/LVQ_processed_frames/test/WN/video7_2_frame_0080.jpg,video7,WN,0080,2
+../dataset/LVQ_processed_frames/test/WN/video7_3_frame_0070.jpg,video7,WN,0070,3
+../dataset/LVQ_processed_frames/test/WN/video7_3_frame_0080.jpg,video7,WN,0080,3
+../dataset/LVQ_processed_frames/test/WN/video7_1_frame_0090.jpg,video7,WN,0090,1
+../dataset/LVQ_processed_frames/test/WN/video7_1_frame_0100.jpg,video7,WN,0100,1
+../dataset/LVQ_processed_frames/test/WN/video7_4_frame_0090.jpg,video7,WN,0090,4
+../dataset/LVQ_processed_frames/test/WN/video7_2_frame_0090.jpg,video7,WN,0090,2
+../dataset/LVQ_processed_frames/test/WN/video7_2_frame_0100.jpg,video7,WN,0100,2
+../dataset/LVQ_processed_frames/test/WN/video7_1_frame_0110.jpg,video7,WN,0110,1
+../dataset/LVQ_processed_frames/test/WN/video7_3_frame_0090.jpg,video7,WN,0090,3
+../dataset/LVQ_processed_frames/test/WN/video7_3_frame_0100.jpg,video7,WN,0100,3
+../dataset/LVQ_processed_frames/test/WN/video7_4_frame_0100.jpg,video7,WN,0100,4
+../dataset/LVQ_processed_frames/test/WN/video7_4_frame_0110.jpg,video7,WN,0110,4
+../dataset/LVQ_processed_frames/test/WN/video7_2_frame_0110.jpg,video7,WN,0110,2
+../dataset/LVQ_processed_frames/test/WN/video7_2_frame_0120.jpg,video7,WN,0120,2
+../dataset/LVQ_processed_frames/test/WN/video7_1_frame_0120.jpg,video7,WN,0120,1
+../dataset/LVQ_processed_frames/test/WN/video7_1_frame_0130.jpg,video7,WN,0130,1
+../dataset/LVQ_processed_frames/test/WN/video7_3_frame_0110.jpg,video7,WN,0110,3
+../dataset/LVQ_processed_frames/test/WN/video7_4_frame_0120.jpg,video7,WN,0120,4
+../dataset/LVQ_processed_frames/test/WN/video7_2_frame_0130.jpg,video7,WN,0130,2
+../dataset/LVQ_processed_frames/test/WN/video7_1_frame_0140.jpg,video7,WN,0140,1
+../dataset/LVQ_processed_frames/test/WN/video7_3_frame_0120.jpg,video7,WN,0120,3
+../dataset/LVQ_processed_frames/test/WN/video7_3_frame_0130.jpg,video7,WN,0130,3
+../dataset/LVQ_processed_frames/test/WN/video7_2_frame_0140.jpg,video7,WN,0140,2
+../dataset/LVQ_processed_frames/test/WN/video7_2_frame_0150.jpg,video7,WN,0150,2
+../dataset/LVQ_processed_frames/test/WN/video7_4_frame_0130.jpg,video7,WN,0130,4
+../dataset/LVQ_processed_frames/test/WN/video7_4_frame_0140.jpg,video7,WN,0140,4
+../dataset/LVQ_processed_frames/test/WN/video7_1_frame_0150.jpg,video7,WN,0150,1
+../dataset/LVQ_processed_frames/test/WN/video7_1_frame_0160.jpg,video7,WN,0160,1
+../dataset/LVQ_processed_frames/test/WN/video7_3_frame_0140.jpg,video7,WN,0140,3
+../dataset/LVQ_processed_frames/test/WN/video7_2_frame_0160.jpg,video7,WN,0160,2
+../dataset/LVQ_processed_frames/test/WN/video7_4_frame_0150.jpg,video7,WN,0150,4
+../dataset/LVQ_processed_frames/test/WN/video7_1_frame_0170.jpg,video7,WN,0170,1
+../dataset/LVQ_processed_frames/test/WN/video7_1_frame_0180.jpg,video7,WN,0180,1
+../dataset/LVQ_processed_frames/test/WN/video7_3_frame_0150.jpg,video7,WN,0150,3
+../dataset/LVQ_processed_frames/test/WN/video7_3_frame_0160.jpg,video7,WN,0160,3
+../dataset/LVQ_processed_frames/test/WN/video7_2_frame_0170.jpg,video7,WN,0170,2
+../dataset/LVQ_processed_frames/test/WN/video7_2_frame_0180.jpg,video7,WN,0180,2
+../dataset/LVQ_processed_frames/test/WN/video7_4_frame_0170.jpg,video7,WN,0170,4
+../dataset/LVQ_processed_frames/test/WN/video7_1_frame_0190.jpg,video7,WN,0190,1
+../dataset/LVQ_processed_frames/test/WN/video7_3_frame_0170.jpg,video7,WN,0170,3
+../dataset/LVQ_processed_frames/test/WN/video7_3_frame_0180.jpg,video7,WN,0180,3
+../dataset/LVQ_processed_frames/test/WN/video7_2_frame_0190.jpg,video7,WN,0190,2
+../dataset/LVQ_processed_frames/test/WN/video7_2_frame_0200.jpg,video7,WN,0200,2
+../dataset/LVQ_processed_frames/test/WN/video7_4_frame_0180.jpg,video7,WN,0180,4
+../dataset/LVQ_processed_frames/test/WN/video7_4_frame_0190.jpg,video7,WN,0190,4
+../dataset/LVQ_processed_frames/test/WN/video7_1_frame_0200.jpg,video7,WN,0200,1
+../dataset/LVQ_processed_frames/test/WN/video7_1_frame_0210.jpg,video7,WN,0210,1
+../dataset/LVQ_processed_frames/test/WN/video7_3_frame_0190.jpg,video7,WN,0190,3
+../dataset/LVQ_processed_frames/test/WN/video7_2_frame_0210.jpg,video7,WN,0210,2
+../dataset/LVQ_processed_frames/test/WN/video7_4_frame_0200.jpg,video7,WN,0200,4
+../dataset/LVQ_processed_frames/test/WN/video7_1_frame_0220.jpg,video7,WN,0220,1
+../dataset/LVQ_processed_frames/test/WN/video7_3_frame_0200.jpg,video7,WN,0200,3
+../dataset/LVQ_processed_frames/test/WN/video7_3_frame_0210.jpg,video7,WN,0210,3
+../dataset/LVQ_processed_frames/test/WN/video7_2_frame_0220.jpg,video7,WN,0220,2
+../dataset/LVQ_processed_frames/test/WN/video7_2_frame_0230.jpg,video7,WN,0230,2
+../dataset/LVQ_processed_frames/test/WN/video7_4_frame_0210.jpg,video7,WN,0210,4
+../dataset/LVQ_processed_frames/test/WN/video7_4_frame_0220.jpg,video7,WN,0220,4
+../dataset/LVQ_processed_frames/test/WN/video7_1_frame_0230.jpg,video7,WN,0230,1
+../dataset/LVQ_processed_frames/test/WN/video7_1_frame_0240.jpg,video7,WN,0240,1
+../dataset/LVQ_processed_frames/test/WN/video7_3_frame_0220.jpg,video7,WN,0220,3
+../dataset/LVQ_processed_frames/test/WN/video7_2_frame_0240.jpg,video7,WN,0240,2
+../dataset/LVQ_processed_frames/test/WN/video7_4_frame_0230.jpg,video7,WN,0230,4
+../dataset/LVQ_processed_frames/test/WN/video7_4_frame_0080.jpg,video7,WN,0080,4
+../dataset/LVQ_processed_frames/test/WN/video7_4_frame_0160.jpg,video7,WN,0160,4
+../dataset/LVQ_processed_frames/test/WN/video7_4_frame_0240.jpg,video7,WN,0240,4
+../dataset/LVQ_processed_frames/test/WN/video7_1_frame_0250.jpg,video7,WN,0250,1
+../dataset/LVQ_processed_frames/test/WN/video7_1_frame_0260.jpg,video7,WN,0260,1
+../dataset/LVQ_processed_frames/test/WN/video7_3_frame_0230.jpg,video7,WN,0230,3
+../dataset/LVQ_processed_frames/test/WN/video7_3_frame_0240.jpg,video7,WN,0240,3
+../dataset/LVQ_processed_frames/test/WN/video7_2_frame_0250.jpg,video7,WN,0250,2
+../dataset/LVQ_processed_frames/test/WN/video7_2_frame_0260.jpg,video7,WN,0260,2
+../dataset/LVQ_processed_frames/test/WN/video7_4_frame_0250.jpg,video7,WN,0250,4

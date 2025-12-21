@@ -55,7 +55,7 @@ def create_colormap(num_classes):
 
 
 
-def visualize_embeddings(embeddings, labels, label_names, save_path='tsne_plot.png', method='tsne'):
+def visualize_embeddings(embeddings, labels, label_names, save_path='tsne_plot.png', method='tsne', custom_labels=None, colormap=None):
     """
     Visualize embeddings using t-SNE or UMAP.
 
@@ -82,14 +82,19 @@ def visualize_embeddings(embeddings, labels, label_names, save_path='tsne_plot.p
         raise ValueError("method must be 'tsne' or 'umap'")
 
     plt.figure(figsize=(10, 8))
-    # colors = create_colormap(len(label_names))
-    # for i, name in enumerate(label_names):
-    #     idx = [j for j, l in enumerate(labels) if l == i]
-    #     plt.scatter(reduced[idx, 0], reduced[idx, 1], label=name, alpha=0.6, color=colors[i % len(colors)])
-    for i, name in enumerate(label_names):
-        idx = [j for j, l in enumerate(labels) if l == i]
-        plt.scatter(reduced[idx, 0], reduced[idx, 1], label=name, alpha=0.6)
-    plt.legend(fontsize=16 )
+    if colormap is not None:
+        for i, name in enumerate(label_names):
+            idx = [j for j, l in enumerate(labels) if l == i]
+            plt.scatter(reduced[idx, 0], reduced[idx, 1], label=name, alpha=0.6, color=colormap[i])
+    else:
+        for i, name in enumerate(label_names):
+            idx = [j for j, l in enumerate(labels) if l == i]
+            plt.scatter(reduced[idx, 0], reduced[idx, 1], label=name, alpha=0.6)
+    
+    if custom_labels is not None:
+        plt.legend(custom_labels, fontsize=16)
+    else:
+        plt.legend(fontsize=16)
     # plt.title(title, fontsize=20)
     plt.tick_params(axis='both', which='major', labelsize=18)
     os.makedirs(os.path.dirname(save_path), exist_ok=True)
