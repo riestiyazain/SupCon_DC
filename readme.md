@@ -4,6 +4,8 @@ This repository provides scripts for training and evaluating contrastive models 
 
 Image and video processing pipelines often encounter distortions due to varying environments and operational conditions. SupCon_DC introduces a novel Supervised Contrastive (SupCon) framework that creates contrastive views for the encoder, enabling effective learning of the distortion manifold with limited labeled data. The framework is designed for few-shot training and is evaluated in cross-dataset settings.
 
+![Framework Overview](assets/views.svg)
+
 ## Dataset 
 Please download the dataset before training. We provide pre-generated stratified k-fold splits for both SupCon and classifier training in the `dataset/csv_kfold_splits_*/` directories. Please adjust the path if you wish to use the provided folds. Otherwise, you can create your own using `create_stratified_csv.py`
 
