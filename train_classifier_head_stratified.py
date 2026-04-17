@@ -38,7 +38,7 @@ def train( model_name,
     val_dataset = DistortedCSVEvalDataset(csv_file=val_csv, root_dir=root_dir, img_size=img_size)
     train_loader = DataLoader(train_dataset, batch_size=batch_size, shuffle=True, num_workers=10, pin_memory=True)
     val_loader = DataLoader(val_dataset, batch_size=batch_size, shuffle=False, num_workers=10, pin_memory=True)
-    num_classes = len(train_dataset.label_names_list)
+    num_classes = len(train_dataset.label_names_list) # for PVD4RCV, this should be harcoded to 8 due to imbalanced scene distribution in kfold splits
 
 
     # 2. Load backbone and freeze it when loading contrastive weights is true
@@ -85,6 +85,8 @@ def train( model_name,
 
     # 5. Training loop with validation
     best_val_acc = 0.0
+    best_classifier = classifier.state_dict()
+    best_backbone = backbone.state_dict() if not freeze_backbone else None
     for epoch in range(num_epochs):
         classifier.train()
         if not freeze_backbone:
@@ -145,7 +147,7 @@ def train( model_name,
         if val_acc > best_val_acc:
             best_val_acc = val_acc
             best_classifier = classifier.state_dict()
-            if not args.freeze_backbone:
+            if not freeze_backbone:
                 best_backbone = backbone.state_dict()       
             
     return best_val_acc, best_classifier, best_backbone

@@ -7,7 +7,7 @@ Image and video processing pipelines often encounter distortions due to varying 
 ![Two-phase framework](assets/two_stage.jpg) 
 
 ## Dataset 
-Please download the dataset before training. We provide pre-generated stratified k-fold splits for both SupCon and classifier training in the `dataset/csv_kfold_splits_*/` directories. Please adjust the path if you wish to use the provided folds. Otherwise, you can create your own using `create_stratified_csv.py`
+Please download the dataset before training. We provide pre-generated stratified k-fold splits for both SupCon and classifier training in the `dataset/csv_kfold_splits_*/` directories. Please adjust the path if you wish to use the provided folds. Otherwise, you can create your own using `create_stratified_csv.py`. Note that for VSQuaD, there are only 3 video scenes that contains all the distortion classes, therefore the splits availabe only for 1shot and 2shots (which we considered full shots).
 
 for KADID10k: https://database.mmsp-kn.de/kadid-10k-database.html
 for TID2013: https://www.ponomarenko.info/tid2013.htm
@@ -18,7 +18,7 @@ for PVD4RCV: https://www-l2ti.univ-paris13.fr/Databases/PVD4RCV/
 
 
 ## Training Contrastive Model
-
+We have provided the hyperparameters used to obtain result in the paper in `configs/contrastive/` folder. 
 ```bash
 python3 train_contrastive_stratified.py \
     --config configs/contrastive/exp_kadid_stratified.yaml \
