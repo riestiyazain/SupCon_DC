@@ -156,7 +156,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Train classifier head with stratified splits")
     parser.add_argument("--csv_dir", type=str, help="Directory containing stratified CSV splits", required=True)
     parser.add_argument("--n_split", type=int, default=5, help="Number of stratified splits")
-    parser.add_argument("--model_name", type=str, help="Backbone model name", required=True)
+    parser.add_argument("--model_name", type=str, help="Backbone model name", required=False, default="ResNet")
     parser.add_argument("--model_path", type=str, help="Path to the pretrained backbone model", required=False)
     parser.add_argument("--lr", type=float, default=1e-3, help="Learning rate for classifier head")
     parser.add_argument("--device", type=str, default="cuda", help="Device to use for training")

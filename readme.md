@@ -4,10 +4,34 @@ Image and video processing pipelines often encounter distortions due to varying 
 
 ![Contrastive views](assets/views.jpg)
 
-![Two-phase framework](assets/two_stage.jpg) 
+![Two-phase framework](assets/two_stage.jpg)
+
+## Reproducing results
+We have compiled the materials needed to reproduce the result reported in the paper such as frames for video datasets (VSQuaD, LVQ, and PVD4RCV), KADID10k 1 JoD images, as well as weights for SupCon for each few-shot configuration across various datasets. The materials are available in Zenodo: https://doi.org/10.5281/zenodo.20594569 
+
+For example to obtain accuracy in Figure 5, the baseline accuracy for 3shot is obtained with:
+```bash 
+python3 train_classifier_head_stratified.py \
+     --csv_dir dataset/csv_kfold_splits_5common_distortion/kadid10k/csv_kfold_3shot \
+     --n_split 10 \
+     --output_dir OUTPUT_PATH \
+     --root_dir PATH_TO_kadid10k/images \
+```
+The accuracy with SupCon weights (best_model.pth available in Zenodo named kadid10k_5classes_3shot.zip) is obtained with:
+
+```bash 
+python3 train_classifier_head_stratified.py \
+     --csv_dir dataset/csv_kfold_splits_5common_distortion/kadid10k/csv_kfold_3shot \
+     --n_split 10 \
+     --model_path PATH_TO_best_model.pth \ 
+     --output_dir OUTPUT_PATH \
+     --root_dir PATH_TO_kadid10k/images \
+     --load_contrastive \
+     --freeze_backbone
+```
 
 ## Dataset 
-Please download the dataset before training. We provide pre-generated stratified k-fold splits for both SupCon and classifier training in the `dataset/csv_kfold_splits_*/` directories. Please adjust the path if you wish to use the provided folds. Otherwise, you can create your own using `create_stratified_csv.py`. Note that for VSQuaD, there are only 3 video scenes that contains all the distortion classes, therefore the splits availabe only for 1shot and 2shots (which we considered full shots).
+ We provide pre-generated stratified k-fold splits for both SupCon and classifier training in the `dataset/csv_kfold_splits_*/` directories. Please adjust the path if you wish to use the provided folds. Otherwise, you can create your own using `create_stratified_csv.py`. Note that for VSQuaD, there are only 3 video scenes that contains all the distortion classes, therefore the splits availabe only for 1shot and 2shots (which we considered full shots).
 
 for KADID10k: https://database.mmsp-kn.de/kadid-10k-database.html
 for TID2013: https://www.ponomarenko.info/tid2013.htm
